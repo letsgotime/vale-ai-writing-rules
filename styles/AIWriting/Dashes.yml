@@ -1,0 +1,8 @@
+extends: existence
+message: "No dashes in prose. Use a period or a comma. More than one per 150 words reads as generated."
+level: suggestion
+scope: text
+nonword: true
+tokens:
+  - '—'
+  - '–'

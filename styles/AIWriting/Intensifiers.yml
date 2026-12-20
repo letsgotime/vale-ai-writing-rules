@@ -1,0 +1,19 @@
+extends: existence
+message: "'%s' hedges before the claim or inflates after it. A sentence that needs it was not sure of itself."
+ignorecase: true
+level: suggestion
+scope: text
+tokens:
+  - actually
+  - truly
+  - simply
+  - just
+  - basically
+  - definitely
+  - certainly
+  - honestly
+  - obviously
+  - incredibly
+  - seriously
+  - literally
+  - undoubtedly

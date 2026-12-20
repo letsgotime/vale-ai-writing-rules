@@ -1,0 +1,38 @@
+extends: existence
+message: "'%s' is a machine-writing tell. Cut it, or say the specific thing."
+ignorecase: true
+level: warning
+scope: text
+tokens:
+  - delv(?:e|es|ed|ing)
+  - elevat(?:e|es|ed|ing)
+  - unlock(?:s|ed|ing)
+  - unleash(?:es|ed|ing)?
+  - empower(?:s|ed|ing)
+  - to empower
+  - embark(?:s|ed|ing)?
+  - tapestry
+  - testament
+  - realm
+  - ever-evolving
+  - deep dive
+  - dive deep
+  - stay tuned
+  - buckle up
+  - look no further
+  - fast-paced world
+  - in today['’]s (?:world|digital age|digital landscape|fast-paced)
+  - at the end of the day
+  - it['’]?s (?:important|worth) (?:to )?not(?:e|ing)
+  - it is important to note
+  - needless to say
+  - when it comes to
+  - take it to the next level
+  - tailored to your unique needs
+  - unique needs
+  - exceed expectations
+  - committed to providing
+  - dedicated to providing
+  - we understand that
+  - strives? to
+  - aims? to

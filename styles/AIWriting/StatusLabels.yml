@@ -1,0 +1,14 @@
+extends: existence
+message: "'%s' is a staff note or status label. A reader does not need it. Say what the thing is."
+ignorecase: true
+level: warning
+scope: text
+tokens:
+  - public edition
+  - draft
+  - for review
+  - TODO
+  - TBD
+  - lorem ipsum
+  - placeholder
+  - work in progress

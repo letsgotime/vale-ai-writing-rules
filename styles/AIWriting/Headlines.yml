@@ -1,0 +1,8 @@
+extends: existence
+message: "Headline reads as a slogan ('%s'). Name what the page or section is, plainly."
+level: suggestion
+scope: heading
+nonword: true
+tokens:
+  - '^(?:\S+\s){0,5}\S+\.$'
+  - '^\w+(?:\s\w+){0,3}\.\s+\w+(?:\s\w+){0,3}\.?$'

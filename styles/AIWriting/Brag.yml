@@ -1,0 +1,14 @@
+extends: existence
+message: "'%s' reads as a brag or a kicker. Make the work the subject, or cut the line that tells the reader it mattered."
+ignorecase: false
+level: suggestion
+scope: text
+tokens:
+  - I (?:built|ran|grew|closed|created|launched|scaled|turned around)
+  - I (?:read|reply to) every
+  - we read every
+  - I(?:['’]m| am) (?:passionate|obsessed)
+  - I care (?:deeply )?about
+  - never once
+  - None of it is theory
+  - That['’]s the (?:whole )?(?:reason|difference|point|part)

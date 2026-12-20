@@ -1,0 +1,26 @@
+extends: substitution
+message: "American English: use '%s' instead of '%s'."
+ignorecase: true
+level: warning
+swap:
+  colour: color
+  colours: colors
+  favour: favor
+  honour: honor
+  behaviour: behavior
+  organisation: organization
+  organisations: organizations
+  optimise: optimize
+  optimised: optimized
+  customise: customize
+  customised: customized
+  realise: realize
+  analyse: analyze
+  centre: center
+  catalogue: catalog
+  programme: program
+  whilst: while
+  travelling: traveling
+  defence: defense
+  licence plate: license plate
+  per cent: percent

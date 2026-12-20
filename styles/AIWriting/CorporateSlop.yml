@@ -1,0 +1,26 @@
+extends: existence
+message: "'%s' is an adjective doing a number's job. Use the figure, or a concrete noun."
+ignorecase: true
+level: warning
+scope: text
+tokens:
+  - leverag(?:e|es|ed|ing)
+  - robust
+  - seamless(?:ly)?
+  - cutting-edge
+  - state-of-the-art
+  - best-in-class
+  - world-class
+  - industry-leading
+  - top-notch
+  - next-level
+  - innovative
+  - revolutionary
+  - revolutioniz(?:e|es|ed|ing)
+  - transformative
+  - game[- ]chang(?:er|ing)
+  - disruptive
+  - passionate(?:ly)?
+  - synerg(?:y|ies)
+  - holistic
+  - touchpoints?

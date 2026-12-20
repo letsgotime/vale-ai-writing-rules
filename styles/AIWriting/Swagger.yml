@@ -1,0 +1,15 @@
+extends: existence
+message: "'%s' is swagger. State the specific evidence and let the reader decide."
+ignorecase: true
+level: warning
+scope: text
+tokens:
+  - we(?:['’]re| are) the best
+  - better than anyone
+  - only we
+  - second to none
+  - nobody else
+  - no one else
+  - no one can
+  - unmatched
+  - unparalleled
