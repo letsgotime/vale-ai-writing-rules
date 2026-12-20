@@ -1,5 +1,7 @@
 # Vale rules that catch AI writing tells, filler and brags
 
+<p align="center"><img src="docs/images/hero.png" alt="Vale listing AI writing tells, filler and brags found in a test page, with the totals" width="100%"></p>
+
 A free set of ten [Vale](https://vale.sh) rules that flag the habits that make writing read as machine written: stock phrases, corporate filler, brag lines, stray dashes and headlines that sound like slogans. Drop it into any docs, blog or marketing repo and it checks every pull request.
 
 This is the rule set behind the copy checks at [Paddock20](https://paddock20.com), published so you can use it too.
